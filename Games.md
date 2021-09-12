@@ -14,15 +14,15 @@
 
 ### Web
 
-Zombs Royale [Logo](https://incog.icu/src/gs/thumbnails/zombsroyale.jpg)
+[Zombs Royale](https://zombsroyale.io) [Logo](https://incog.icu/src/gs/thumbnails/zombsroyale.jpg)
 
-Shell Shockers [Logo](https://incog.icu/src/gs/thumbnails/shellshockers.jpg)
+[Shell Shockers](https://shellshock.io) [Logo](https://incog.icu/src/gs/thumbnails/shellshockers.jpg)
 
-Paper.io [Logo](https://incog.icu/src/gs/thumbnails/paper-io.jpg)
+[Paper.io](https://paper-io.com) [Logo](https://incog.icu/src/gs/thumbnails/paper-io.jpg)
 
-Justfall.lol [logo](https://incog.icu/src/gs/thumbnails/justfall-lol.jpg)
+[Justfall.lol](https://justfall.lol) [logo](https://incog.icu/src/gs/thumbnails/justfall-lol.jpg)
 
-1v1.lol [Logo](https://incog.icu/src/gs/thumbnails/1v1-lol.jpg)
+[1v1.lol](https://1v1.lol) [Logo](https://incog.icu/src/gs/thumbnails/1v1-lol.jpg)
 
 ### Flash
 
