@@ -8,7 +8,9 @@
 
 ### Games
 
-[Games](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/master/views/archive/g)
+Uploaded [Games](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/html5)
+
+Not Added [Games](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/master/views/archive/g)
 
 [Syobon Action](https://github.com/int3/open-syobon-action.js/tree/gh-pages) [Icon](https://www.giantbomb.com/a/uploads/scale_medium/11/110010/1531798-shobon_action.jpg)
 
@@ -28,4 +30,18 @@
 
 ### Flash
 
+Not Added [Flash](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/flash)
+
 ### Retro
+
+Not Added [Retro](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/gba)
+
+Not Added [Retro](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/genesis)
+
+Not Added [Retro](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/n64)
+
+Not Added [Retro](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/nes)
+
+Not Added [Retro](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/snes)
+
+[Easy download](https://download-directory.github.io)
