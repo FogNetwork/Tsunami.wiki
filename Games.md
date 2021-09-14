@@ -8,7 +8,7 @@
 
 ### Games
 
-Uploaded [Games](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/html5)
+Uploaded [Games](https://github.com/UnnamedNoob/Uncensored/tree/main/public/gamefiles/html5) [Pacman Icon](https://incog.icu/src/gs/thumbnails/pacman.jpg)
 
 Not Added [Games](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/master/views/archive/g)
 
