@@ -8,7 +8,7 @@
   - [Locally](#locally)
   - [Deploy](#deploy)
   - [Proxies](#proxies)
-  - [Config](#config)
+  - [Configuration](#configuration)
 - [Support](#support)
   - [FAQ](#faq)
   - [Contact](#contact)
@@ -58,15 +58,13 @@
 
 ### Locally
 
-```
-cd tsunami
-```
+```sh
+git clone https://github.com/FogNetwork/Tsunami
 
-```
+cd Tsunami
+
 npm install
-```
 
-```
 npm start
 ```
 
@@ -88,7 +86,7 @@ Smoke and Corrosion are hosted locally, so you don't need a subdomain
 
 [Locally (Corrosion)](https://github.com/titaniumnetwork-dev/Corrosion)
 
-### Config
+### Configuration
 
 ```json
 {
@@ -175,4 +173,4 @@ Nebelung - Discord Coming Soon!
 
 See [CONTRIBUTING.md](https://github.com/FogNetwork/Tsunami/blob/main/CONTRIBUTING.md)
 
-Thank You: Quite A Fancy Emerald, Inspiration for Tsunami
+Special Thanks Quite A Fancy Emerald Inspiration for Tsunami
