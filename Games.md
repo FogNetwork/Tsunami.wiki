@@ -22,6 +22,8 @@ Not Added [Friday Night Funkin](https://github.com/snipergaming888/snipergaming8
 
 [MineKhan](https://github.com/titaniumnetwork-dev/Holy-Unblocker/blob/master/views/archive/g/mcjs.html) [Logo](https://raw.githubusercontent.com/titaniumnetwork-dev/Holy-Unblocker/master/views/assets/img/mc.png)
 
+[Achievement Unlocked Logo](https://upload.wikimedia.org/wikipedia/en/3/34/Achievement_Unlocked_Title_Screen_Screenshot.jpg)
+
 ### Web
 
 [Zombs Royale](https://zombsroyale.io) [Logo](https://incog.icu/src/gs/thumbnails/zombsroyale.jpg)
