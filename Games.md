@@ -16,7 +16,7 @@ Not Added [Games](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/mas
 
 [Gopher Kart](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/master/views/archive/gopher) [Logo](https://github.com/titaniumnetwork-dev/Holy-Unblocker/blob/master/views/assets/img/gopher2.png)
 
-Not Added [Friday Night Funkin](https://github.com/snipergaming888/snipergaming888.github.io/tree/main/week6) [Logo](https://incog.icu/src/gs/thumbnails/fnf.jpg)
+[Friday Night Funkin](https://github.com/Nebelung-Dev/Friday-Night-Funkin) [Logo](https://raw.githubusercontent.com/titaniumnetwork-dev/Incognito/main/static/src/gs/thumbnails/fnf.jpg)
 
 [Geometry Dash](https://github.com/titaniumnetwork-dev/Holy-Unblocker/tree/master/views/archive/g/geometrydash) [Logo](https://raw.githubusercontent.com/titaniumnetwork-dev/Holy-Unblocker/master/views/assets/img/geometrydash.png)
 
