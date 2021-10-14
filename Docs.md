@@ -93,6 +93,7 @@ Smoke and Corrosion are hosted locally, so you don't need a subdomain
 ```json
 {
     "port": "8080",
+    "lite": "false",
     "auth": "false",
     "username": "user",
     "password": "secret"
@@ -101,7 +102,9 @@ Smoke and Corrosion are hosted locally, so you don't need a subdomain
 
 `"port": "8080"` Changes the port 
 
-`"auth": "false"` Basic authentication, set to true of false
+`"lite": "false"` Hides Womginx and PyDodge, set to true or false 
+
+`"auth": "false"` Basic authentication, set to true or false
 
 `"username"` Username for authentication
 
@@ -110,7 +113,7 @@ Smoke and Corrosion are hosted locally, so you don't need a subdomain
 **/public/js/go.js**
 
 ```js
-var smokeproxy = window.location.protocol + "//" + window.location.hostname + "/smoke/"
+var smokeproxy = window.location.protocol + "//" + window.location.hostname + "/smoke/gateway?url="
 
 var corrosionproxy = window.location.protocol + "//" + window.location.hostname + "/corrosion/gateway?url="
 
@@ -154,7 +157,7 @@ Captcha is only supported on womginx, though the support is limited
 
 **Why is Discord not working properly?**
 
-Try using womginx or Corrosion. Refreshing the page might help
+Try using Womginx or Corrosion. Refreshing the page might help
 
 ### Contact
 
@@ -167,6 +170,8 @@ Nebelung - Discord Coming Soon!
 [Smoke](https://github.com/FogNetwork/Smoke)
 
 [Corrosion](https://github.com/titaniumnetwork-dev/Corrosion)
+
+[Modified Corrosion](https://github.com/BinBashBanana/Corrosion-Heroku)
 
 [Womginx](https://github.com/binary-person/womginx)
 
