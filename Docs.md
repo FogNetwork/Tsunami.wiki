@@ -37,6 +37,7 @@
 - Chatbox connected to discord
 - Tab cloaking and other cool features
 - Basic auth
+- Customizable CSS
 - Looks good
 
 ## Pages
